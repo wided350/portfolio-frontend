@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Widad | Front-End Developer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#f4f6f8;color:#333}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#111;
+  padding:15px;
+  z-index:1000;
+  text-align:center;
+}
+nav a{
+  color:#fff;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* HERO */
+header{
+  height:100vh;
+  background:linear-gradient(120deg,#111,#333);
+  color:#fff;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding-top:60px;
+}
+header h1{font-size:3rem}
+header span{color:#00ffd5}
+header p{margin:15px 0;font-size:1.3rem}
+
+/* BUTTON */
+.btn{
+  padding:12px 28px;
+  background:#00ffd5;
+  border:none;
+  border-radius:25px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* SECTIONS */
+section{
+  padding:90px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+h2{text-align:center;margin-bottom:50px;font-size:2rem}
+
+/* ABOUT */
+.about{text-align:center;max-width:700px;margin:auto}
+
+/* SKILLS */
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:15px;
+}
+.skill{
+  background:#111;
+  color:#fff;
+  padding:12px 20px;
+  border-radius:20px;
+  transition:.3s;
+}
+.skill:hover{
+  transform:scale(1.15);
+  background:#00ffd5;
+  color:#111;
+}
+
+/* PROJECTS */
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+.project{
+  background:#fff;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,.15);
+  transform:translateY(60px);
+  opacity:0;
+  transition:.6s;
+}
+.project img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+.project div{padding:20px}
+.project button{
+  margin-top:10px;
+  padding:8px 15px;
+  border:none;
+  background:#111;
+  color:#fff;
+  cursor:pointer;
+  border-radius:20px;
+}
+
+/* CONTACT */
+.contact{text-align:center}
+.contact a{
+  display:inline-block;
+  margin:10px;
+  font-weight:bold;
+  text-decoration:none;
+  color:#111;
+}
+
+/* FOOTER */
+footer{
+  background:#111;
+  color:#fff;
+  text-align:center;
+  padding:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  header h1{font-size:2.2rem}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header id="home">
+  <div>
+    <h1>I’m <span id="type"></span></h1>
+    <p>Front-End Developer</p>
+    <p>Available for Freelance Work</p>
+    <button class="btn" onclick="goProjects()">Hire Me</button>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p class="about">
+    Computer Science student & Front-End Developer.
+    I build clean, responsive and modern websites.
+    Ready for freelance and remote work.
+  </p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">HTML5</div>
+    <div class="skill">CSS3</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">React</div>
+    <div class="skill">GitHub</div>
+    <div class="skill">Responsive UI</div>
+  </div>
+</section>
+
+<section>
+  <h2>Services</h2>
+  <div class="projects">
+    <div class="project"><div><h3>Landing Pages</h3><p>Modern & responsive landing pages.</p></div></div>
+    <div class="project"><div><h3>Figma to HTML</h3><p>Pixel-perfect conversion.</p></div></div>
+    <div class="project"><div><h3>UI Websites</h3><p>Clean UI with animations.</p></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <!-- PROJECT 1 -->
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Landing Page">
+      <div>
+        <h3>Landing Page</h3>
+        <p>Responsive landing page with clean UI.</p>
+        <button>Live Demo</button>
+      </div>
+    </div>
+
+    <!-- PROJECT 2 -->
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="Dashboard">
+      <div>
+        <h3>Dashboard UI</h3>
+        <p>Admin dashboard built with HTML, CSS & JS.</p>
+        <button>Live Demo</button>
+      </div>
+    </div>
+
+    <!-- PROJECT 3 -->
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113" alt="Netflix Clone">
+      <div>
+        <h3>Netflix Clone</h3>
+        <p>Homepage clone focused on responsiveness.</p>
+        <button>Live Demo</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <a href="mailto:widad.dev@gmail.com">📧 Email</a>
+  <a href="https://github.com/wided350">💻 GitHub</a>
+  <a href="#">🔗 LinkedIn</a>
+</section>
+
+<footer>© 2025 Widad – Front-End Developer</footer>
+
+<script>
+/* typing animation */
+const text="Widad 👋";
+let i=0;
+function typing(){
+  if(i<text.length){
+    document.getElementById("type").innerHTML+=text.charAt(i);
+    i++;
+    setTimeout(typing,120);
+  }
+}
+typing();
+
+/* scroll to projects */
+function goProjects(){
+  document.getElementById("projects").scrollIntoView({behavior:"smooth"});
+}
+
+/* scroll animation */
+const projects=document.querySelectorAll(".project");
+window.addEventListener("scroll",()=>{
+  projects.forEach(p=>{
+    if(p.getBoundingClientRect().top < window.innerHeight-100){
+      p.style.opacity=1;
+      p.style.transform="translateY(0)";
+    }
+  });
+});
+</script>
+
+</body>
+</html>
+
